@@ -1,0 +1,10 @@
+{
+  "nodeTextKeys": {
+    "book": "title",
+    "author": "name",
+    "publisher": "name",
+    "series": "title"
+  },
+  "description": "Goodreads Books dataset node text key mappings",
+  "version": "1.0"
+}

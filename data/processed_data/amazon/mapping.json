@@ -1,0 +1,8 @@
+{
+  "nodeTextKeys": {
+    "item": "title",
+    "brand": "name"
+  },
+  "description": "Amazon Products dataset node text key mappings",
+  "version": "1.0"
+}

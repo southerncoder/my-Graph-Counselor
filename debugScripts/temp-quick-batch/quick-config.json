@@ -1,0 +1,29 @@
+{
+  "name": "Quick Test Batch",
+  "description": "Minimal test with lmstudio provider",
+  "datasets": [
+    "amazon"
+  ],
+  "models": [
+    "qwen/qwen3-4b-thinking-2507"
+  ],
+  "providers": [
+    "lmstudio"
+  ],
+  "strategies": {
+    "reflection": [
+      "None"
+    ],
+    "compound": [
+      "None"
+    ]
+  },
+  "commonConfig": {
+    "maxSteps": 3,
+    "maxQuestions": 1,
+    "judgeCorrect": "groundtruth"
+  },
+  "outputDir": "../debugScripts/temp-quick-batch",
+  "parallel": false,
+  "maxConcurrent": 1
+}

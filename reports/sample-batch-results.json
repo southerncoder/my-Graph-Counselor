@@ -1,0 +1,138 @@
+{
+  "metadata": {
+    "generated": "2025-08-24T12:00:00.000Z",
+    "totalExperiments": 8,
+    "batchName": "Sample Multi-Strategy Evaluation"
+  },
+  "summary": {
+    "totalExperiments": 8,
+    "successful": 7,
+    "failed": 1,
+    "averageAccuracy": 0.71,
+    "bestAccuracy": 0.95,
+    "worstAccuracy": 0.42,
+    "duration": 3600000
+  },
+  "results": [
+    {
+      "experimentId": "amazon-Meta-Llama-3.1-70B-Instruct-lmstudio-None-None",
+      "config": {
+        "dataset": "amazon",
+        "modelName": "Meta-Llama-3.1-70B-Instruct",
+        "modelProvider": "lmstudio",
+        "reflexionStrategy": "None",
+        "compoundStrategy": "None",
+        "maxSteps": 15
+      },
+      "success": true,
+      "accuracy": 0.65,
+      "duration": 420000,
+      "outputFile": "./batch-results/amazon-basic.jsonl"
+    },
+    {
+      "experimentId": "amazon-Meta-Llama-3.1-70B-Instruct-lmstudio-Reflexion-None",
+      "config": {
+        "dataset": "amazon",
+        "modelName": "Meta-Llama-3.1-70B-Instruct",
+        "modelProvider": "lmstudio",
+        "reflexionStrategy": "Reflexion",
+        "compoundStrategy": "None",
+        "maxSteps": 15
+      },
+      "success": true,
+      "accuracy": 0.78,
+      "duration": 540000,
+      "outputFile": "./batch-results/amazon-reflexion.jsonl"
+    },
+    {
+      "experimentId": "amazon-Meta-Llama-3.1-70B-Instruct-lmstudio-None-compound",
+      "config": {
+        "dataset": "amazon",
+        "modelName": "Meta-Llama-3.1-70B-Instruct",
+        "modelProvider": "lmstudio",
+        "reflexionStrategy": "None",
+        "compoundStrategy": "compound",
+        "maxSteps": 15
+      },
+      "success": true,
+      "accuracy": 0.72,
+      "duration": 480000,
+      "outputFile": "./batch-results/amazon-compound.jsonl"
+    },
+    {
+      "experimentId": "dblp-Meta-Llama-3.1-70B-Instruct-lmstudio-None-None",
+      "config": {
+        "dataset": "dblp",
+        "modelName": "Meta-Llama-3.1-70B-Instruct",
+        "modelProvider": "lmstudio",
+        "reflexionStrategy": "None",
+        "compoundStrategy": "None",
+        "maxSteps": 15
+      },
+      "success": true,
+      "accuracy": 0.82,
+      "duration": 380000,
+      "outputFile": "./batch-results/dblp-basic.jsonl"
+    },
+    {
+      "experimentId": "dblp-Meta-Llama-3.1-70B-Instruct-lmstudio-Reflexion-None",
+      "config": {
+        "dataset": "dblp",
+        "modelName": "Meta-Llama-3.1-70B-Instruct",
+        "modelProvider": "lmstudio",
+        "reflexionStrategy": "Reflexion",
+        "compoundStrategy": "None",
+        "maxSteps": 15
+      },
+      "success": true,
+      "accuracy": 0.95,
+      "duration": 620000,
+      "outputFile": "./batch-results/dblp-reflexion.jsonl"
+    },
+    {
+      "experimentId": "dblp-Meta-Llama-3.1-70B-Instruct-lmstudio-None-compound",
+      "config": {
+        "dataset": "dblp",
+        "modelName": "Meta-Llama-3.1-70B-Instruct",
+        "modelProvider": "lmstudio",
+        "reflexionStrategy": "None",
+        "compoundStrategy": "compound",
+        "maxSteps": 15
+      },
+      "success": true,
+      "accuracy": 0.88,
+      "duration": 510000,
+      "outputFile": "./batch-results/dblp-compound.jsonl"
+    },
+    {
+      "experimentId": "biomedical-Meta-Llama-3.1-70B-Instruct-lmstudio-None-None",
+      "config": {
+        "dataset": "biomedical",
+        "modelName": "Meta-Llama-3.1-70B-Instruct",
+        "modelProvider": "lmstudio",
+        "reflexionStrategy": "None",
+        "compoundStrategy": "None",
+        "maxSteps": 15
+      },
+      "success": true,
+      "accuracy": 0.42,
+      "duration": 290000,
+      "outputFile": "./batch-results/biomedical-basic.jsonl"
+    },
+    {
+      "experimentId": "biomedical-Meta-Llama-3.1-70B-Instruct-lmstudio-Reflexion-None",
+      "config": {
+        "dataset": "biomedical",
+        "modelName": "Meta-Llama-3.1-70B-Instruct",
+        "modelProvider": "lmstudio",
+        "reflexionStrategy": "Reflexion",
+        "compoundStrategy": "None",
+        "maxSteps": 15
+      },
+      "success": false,
+      "error": "Provider timeout after 300s",
+      "duration": 300000,
+      "outputFile": "./batch-results/biomedical-reflexion.jsonl"
+    }
+  ]
+}

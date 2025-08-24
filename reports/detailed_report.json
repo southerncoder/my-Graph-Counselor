@@ -1,0 +1,28 @@
+{
+  "total_questions": 3,
+  "correct_answers": 3,
+  "exact_match_score": 1,
+  "avg_steps": 0,
+  "avg_reflection_rounds": 0,
+  "detailed_results": [
+    {
+      "qid": "q1",
+      "question": "Test question 1"
+    },
+    {
+      "qid": "q2",
+      "question": "Test question 2"
+    },
+    {
+      "qid": "q3",
+      "question": "Test question 3"
+    }
+  ],
+  "evaluation_timestamp": "2025-08-24T05:54:46.578Z",
+  "model_name": "test-llama-3.1-70b",
+  "agent_type": "graph-reflect",
+  "bleu_score": 1,
+  "rouge1_score": 1,
+  "rouge2_score": 1,
+  "rougeL_score": 1
+}

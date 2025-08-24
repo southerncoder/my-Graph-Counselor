@@ -1,0 +1,22 @@
+{
+  "nodeTextKeys": {
+    "Anatomy": "name",
+    "Biological_Process": "name",
+    "Biological Process": "name",
+    "Cellular_Component": "name",
+    "Cellular Component": "name",
+    "Compound": "name",
+    "Disease": "name",
+    "Gene": "name",
+    "Molecular_Function": "name",
+    "Molecular Function": "name",
+    "Pathway": "name",
+    "Pharmacologic_Class": "name",
+    "Pharmacologic Class": "name",
+    "Side_Effect": "name",
+    "Side Effect": "name",
+    "Symptom": "name"
+  },
+  "description": "Biomedical Knowledge dataset node text key mappings",
+  "version": "1.0"
+}

@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Graph-Counselor Experiment Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .header { background: #f5f5f5; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        .section { margin: 20px 0; }
+        .chart-container { width: 100%; height: 400px; margin: 20px 0; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .stat-card { background: #f9f9f9; padding: 15px; border-radius: 8px; text-align: center; }
+        .comparison-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        .comparison-table th, .comparison-table td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        .comparison-table th { background-color: #f5f5f5; }
+        .best { color: #28a745; font-weight: bold; }
+        .worst { color: #dc3545; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>📊 Graph-Counselor Experiment Report</h1>
+        <p>Generated: 2025-08-24T07:47:24.587Z</p>
+        <p>Total Experiments: 8</p>
+    </div>
+
+    
+    <div class="section">
+        <h2>📈 Overall Statistics</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Average Accuracy</h3>
+                <h2>65.25%</h2>
+            </div>
+            <div class="stat-card">
+                <h3>Best Performance</h3>
+                <h2 class="best">95.00%</h2>
+            </div>
+            <div class="stat-card">
+                <h3>Worst Performance</h3>
+                <h2 class="worst">0.00%</h2>
+            </div>
+            <div class="stat-card">
+                <h3>Standard Deviation</h3>
+                <h2>28.92%</h2>
+            </div>
+        </div>
+    </div>
+    
+
+    
+    <div class="section">
+        <h2>📊 Performance Charts</h2>
+        
+        <h3>Accuracy by Dataset</h3>
+        <div class="chart-container">
+            <canvas id="datasetChart"></canvas>
+        </div>
+        
+        <h3>Accuracy by Strategy</h3>
+        <div class="chart-container">
+            <canvas id="strategyChart"></canvas>
+        </div>
+    </div>
+    
+
+    
+    <div class="section">
+        <h2>📋 Detailed Comparisons</h2>
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Experiment</th>
+                    <th>Dataset</th>
+                    <th>Model</th>
+                    <th>Reflection</th>
+                    <th>Compound</th>
+                    <th>Accuracy</th>
+                    <th>Duration</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                    <tr>
+                        <td>amazon-Meta-Llama-3.1-70B-Instruct-lmstudio-None-None</td>
+                        <td>amazon</td>
+                        <td>Meta-Llama-3.1-70B-Instruct</td>
+                        <td>None</td>
+                        <td>None</td>
+                        <td class="">65.00%</td>
+                        <td>420s</td>
+                    </tr>
+                
+                    <tr>
+                        <td>amazon-Meta-Llama-3.1-70B-Instruct-lmstudio-Reflexion-None</td>
+                        <td>amazon</td>
+                        <td>Meta-Llama-3.1-70B-Instruct</td>
+                        <td>Reflexion</td>
+                        <td>None</td>
+                        <td class="">78.00%</td>
+                        <td>540s</td>
+                    </tr>
+                
+                    <tr>
+                        <td>amazon-Meta-Llama-3.1-70B-Instruct-lmstudio-None-compound</td>
+                        <td>amazon</td>
+                        <td>Meta-Llama-3.1-70B-Instruct</td>
+                        <td>None</td>
+                        <td>compound</td>
+                        <td class="">72.00%</td>
+                        <td>480s</td>
+                    </tr>
+                
+                    <tr>
+                        <td>dblp-Meta-Llama-3.1-70B-Instruct-lmstudio-None-None</td>
+                        <td>dblp</td>
+                        <td>Meta-Llama-3.1-70B-Instruct</td>
+                        <td>None</td>
+                        <td>None</td>
+                        <td class="">82.00%</td>
+                        <td>380s</td>
+                    </tr>
+                
+                    <tr>
+                        <td>dblp-Meta-Llama-3.1-70B-Instruct-lmstudio-Reflexion-None</td>
+                        <td>dblp</td>
+                        <td>Meta-Llama-3.1-70B-Instruct</td>
+                        <td>Reflexion</td>
+                        <td>None</td>
+                        <td class="best">95.00%</td>
+                        <td>620s</td>
+                    </tr>
+                
+                    <tr>
+                        <td>dblp-Meta-Llama-3.1-70B-Instruct-lmstudio-None-compound</td>
+                        <td>dblp</td>
+                        <td>Meta-Llama-3.1-70B-Instruct</td>
+                        <td>None</td>
+                        <td>compound</td>
+                        <td class="">88.00%</td>
+                        <td>510s</td>
+                    </tr>
+                
+                    <tr>
+                        <td>biomedical-Meta-Llama-3.1-70B-Instruct-lmstudio-None-None</td>
+                        <td>biomedical</td>
+                        <td>Meta-Llama-3.1-70B-Instruct</td>
+                        <td>None</td>
+                        <td>None</td>
+                        <td class="">42.00%</td>
+                        <td>290s</td>
+                    </tr>
+                
+                    <tr>
+                        <td>biomedical-Meta-Llama-3.1-70B-Instruct-lmstudio-Reflexion-None</td>
+                        <td>biomedical</td>
+                        <td>Meta-Llama-3.1-70B-Instruct</td>
+                        <td>Reflexion</td>
+                        <td>None</td>
+                        <td class="worst">0.00%</td>
+                        <td>300s</td>
+                    </tr>
+                
+            </tbody>
+        </table>
+    </div>
+    
+
+    
+    <script>
+        // Dataset accuracy chart
+        const datasetData = {"labels":["amazon","dblp","biomedical"],"datasets":[{"label":"Average Accuracy","data":[0.7166666666666668,0.8833333333333333,0.21],"backgroundColor":"rgba(54, 162, 235, 0.5)","borderColor":"rgba(54, 162, 235, 1)","borderWidth":1}]};
+        new Chart(document.getElementById('datasetChart'), {
+            type: 'bar',
+            data: datasetData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 1,
+                        ticks: {
+                            callback: function(value) {
+                                return (value * 100).toFixed(0) + '%';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+        // Strategy accuracy chart
+        const strategyData = {"labels":["None","Reflexion"],"datasets":[{"label":"Average Accuracy","data":[0.698,0.5766666666666667],"backgroundColor":"rgba(255, 99, 132, 0.5)","borderColor":"rgba(255, 99, 132, 1)","borderWidth":1}]};
+        new Chart(document.getElementById('strategyChart'), {
+            type: 'bar',
+            data: strategyData,
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 1,
+                        ticks: {
+                            callback: function(value) {
+                                return (value * 100).toFixed(0) + '%';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+    
+</body>
+</html>

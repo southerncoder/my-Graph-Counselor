@@ -1,0 +1,18 @@
+Evaluation Report
+================
+
+Model: test-llama-3.1-70b
+Agent Type: graph-reflect
+Evaluation Time: 2025-08-24T05:54:46.578Z
+Total Questions: 3
+
+Accuracy Metrics:
+- Exact Match: 100.0% (3/3)
+- BLEU Score: 1.000
+- ROUGE-1: 1.000
+- ROUGE-2: 1.000
+- ROUGE-L: 1.000
+
+Performance Metrics:
+- Average Steps: 0.0
+- Average Reflection Rounds: 0.0

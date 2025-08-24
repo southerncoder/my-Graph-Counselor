@@ -1,0 +1,10 @@
+{
+  "nodeTextKeys": {
+    "opinion": "plain_text",
+    "opinion_cluster": "syllabus",
+    "docket": "pacer_case_id",
+    "court": "full_name"
+  },
+  "description": "Legal Documents dataset node text key mappings",
+  "version": "1.0"
+}

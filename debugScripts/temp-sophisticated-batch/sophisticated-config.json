@@ -1,0 +1,36 @@
+{
+  "name": "Sophisticated Batch Test",
+  "description": "Comprehensive test with lmstudio provider using multiple datasets and strategies",
+  "datasets": [
+    "amazon",
+    "biomedical",
+    "dblp"
+  ],
+  "models": [
+    "qwen/qwen3-4b-thinking-2507"
+  ],
+  "providers": [
+    "lmstudio"
+  ],
+  "strategies": {
+    "reflection": [
+      "None",
+      "Reflexion"
+    ],
+    "compound": [
+      "None",
+      "compound"
+    ]
+  },
+  "commonConfig": {
+    "maxSteps": 5,
+    "maxQuestions": 2,
+    "maxReflections": 1,
+    "judgeCorrect": "groundtruth",
+    "zeroShot": false,
+    "timeout": 30000
+  },
+  "outputDir": "../debugScripts/temp-sophisticated-batch",
+  "parallel": false,
+  "maxConcurrent": 1
+}

@@ -1,0 +1,9 @@
+{
+  "nodeTextKeys": {
+    "paper": "title",
+    "author": "name",
+    "venue": "name"
+  },
+  "description": "Maple Chemistry dataset node text key mappings",
+  "version": "1.0"
+}

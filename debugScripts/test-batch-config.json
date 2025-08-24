@@ -1,0 +1,33 @@
+{
+  "name": "Sample Batch Experiment",
+  "description": "Test batch processing across multiple configurations",
+  "datasets": [
+    "amazon",
+    "dblp"
+  ],
+  "models": [
+    "Meta-Llama-3.1-70B-Instruct"
+  ],
+  "providers": [
+    "lmstudio"
+  ],
+  "strategies": {
+    "reflection": [
+      "None",
+      "Reflexion"
+    ],
+    "compound": [
+      "None",
+      "compound"
+    ]
+  },
+  "commonConfig": {
+    "maxSteps": 15,
+    "maxReflections": 3,
+    "judgeCorrect": "llm",
+    "zeroShot": false
+  },
+  "outputDir": "./batch-results",
+  "parallel": false,
+  "maxConcurrent": 2
+}
